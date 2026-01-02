@@ -1,0 +1,7 @@
+{
+  "name": "ArchiTraveler AI",
+  "description": "A high-end photo tourism app that identifies landmarks, researches their history using real-time search, and provides an AR-style narrated audio tour experience.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
